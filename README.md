@@ -25,7 +25,7 @@ The project translates governance policy into an operational framework covering:
 - an eight-module Streamlit governance portal;
 - continuous validation through GitHub Actions.
 
-**[View the live governance portal](PASTE-YOUR-STREAMLIT-URL-HERE)**  
+**[View the live governance portal](https://enterprise-data-governance-model.streamlit.app/)**  
 **[Explore the repository](https://github.com/ernestowendling/enterprise-data-governance-operating-model)**
 
 ## Other featured projects
