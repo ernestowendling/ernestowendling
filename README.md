@@ -1,47 +1,49 @@
 # Ernesto Wendling
 
-**Data Governance · Enterprise AI · Automation · Regulated Financial Services**
+**Governed data, AI and automation for regulated financial services**
 
-I design practical, auditable data-governance and AI-enabled solutions for regulated organisations.
+I bring more than 12 years of experience in European financial services, spanning data governance, operational control and business transformation.
 
-My background combines more than 12 years in European financial services with hands-on work in data governance, Python, SQL, APIs, LLM applications, data validation and workflow automation. I focus on translating governance principles and business requirements into controlled, operational solutions.
+I design and prototype practical, auditable solutions that translate governance requirements into accountable operating models, validation controls, traceable workflows and human-supervised AI. My work connects business ownership with documented technical evidence using Python, SQL, APIs, Streamlit and LLM-based applications.
 
 ## Flagship project
 
 ### [Enterprise Data Governance Operating Model](https://github.com/ernestowendling/enterprise-data-governance-operating-model)
 
-A DAMA-aligned data-governance operating model for a fictional regulated Swiss insurer.
+A DAMA-aligned data-governance operating model for a fictional regulated Swiss insurer, demonstrating how governance policy can be translated into an operational framework.
 
-The project translates governance policy into an operational framework covering:
+**What it demonstrates:**
 
-- five governed data domains;
-- Data Owner, Data Steward and Data Custodian accountability;
-- a 45-term business glossary;
-- data-quality rules and thresholds;
-- governance-issue and access-exception management;
-- AI use-case readiness, risk classification and human oversight;
-- six governance standards and four operational workflows;
-- automated structural, schema and referential controls;
-- an eight-module Streamlit governance portal;
-- continuous validation through GitHub Actions.
+* governed data domains with defined ownership and accountability
+* a business glossary and measurable data-quality thresholds
+* governance-issue and access-exception management
+* AI use-case classification, risk assessment and human oversight
+* automated structural, schema and referential controls
+* operational governance workflows through a Streamlit portal
+* continuous validation through GitHub Actions
 
-**[View the live governance portal](https://enterprise-data-governance-model.streamlit.app/)**  
-**[Explore the repository](https://github.com/ernestowendling/enterprise-data-governance-operating-model)**
+[View the live governance portal](https://enterprise-data-governance-model.streamlit.app/) · [Explore the repository](https://github.com/ernestowendling/enterprise-data-governance-operating-model)
 
-## Other featured projects
+## Selected projects
 
-- **SAP Business AI Workflow** — Invoice extraction, supplier and purchase-order validation, approval controls and an auditable decision trail.
-- **ESG Reporting AI Assistant** — Grounded AI support for ESG reporting, regulatory analysis and evidence-based disclosure drafting.
-- **Python Control Lab** — Applied data validation, exception handling and business-process automation.
+* **[SAP Business AI Workflow](https://github.com/ernestowendling/SAP-Business-AI-Workflow)** — Controlled invoice extraction, supplier and purchase-order validation, approval controls and an auditable decision trail.
+* **[ESG Reporting AI Assistant](https://github.com/ernestowendling/esg-reporting-ai-assistant)** — Grounded AI support for ESG reporting, regulatory analysis, source citation and evidence-based disclosure drafting.
+* **[Python Control Lab](https://github.com/ernestowendling/diamond-python-control-lab)** — Applied data validation, exception handling and controlled business-process automation.
 
 ## Core capabilities
 
-Data Governance · Data Quality · AI Governance · Governance Controls · Python · SQL · Streamlit · APIs · pytest · GitHub Actions · LLMs · RAG · SAP Business AI · ESG Data
+**Data governance:** Operating models · Accountability · Business glossaries · Data quality · Governance controls
+
+**Governed AI:** Risk classification · Human oversight · Traceability · Source citation · Audit trails
+
+**Technical prototyping:** Python · SQL · Streamlit · APIs · pytest · GitHub Actions · LLMs · RAG
+
+**Domain experience:** European financial services · ESG data · SAP-enabled business processes
 
 ## Current focus
 
-Applying my regulated-industry experience to data governance, AI governance and controlled enterprise automation roles where business accountability, technology and auditability must work together.
+I am focused on data-governance, AI-governance and controlled-automation roles across Europe where business accountability, regulatory expectations and technical implementation must work together.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/ernestowendling/) · [Email](mailto:ergwendling@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/ernestowendling) · [Email](mailto:ergwendling@gmail.com)
