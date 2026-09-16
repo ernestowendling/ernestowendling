@@ -1,4 +1,4 @@
-# Ernesto Wendling
+# Ernesto
 
 **Governed data, AI and automation for regulated financial services**
 
@@ -46,4 +46,4 @@ I am focused on data-governance, AI-governance and controlled-automation roles a
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/ernestowendling) · [Email](mailto:ergwendling@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/ernestowendling)
