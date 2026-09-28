@@ -1,48 +1,31 @@
-# Ernesto
+# Data, AI & Governance
 
-**Governed data, AI and automation for regulated financial services**
+Practical prototypes connecting data ownership, AI risk controls and traceable workflows.
 
-I bring more than 12 years of experience in European financial services, spanning data governance, operational control and business transformation.
-
-I design and prototype practical, auditable solutions that translate governance requirements into accountable operating models, validation controls, traceable workflows and human-supervised AI. My work connects business ownership with documented technical evidence using Python, SQL, APIs, Streamlit and LLM-based applications.
-
-## Flagship project
-
-### [Enterprise Data Governance Operating Model](https://github.com/ernestowendling/enterprise-data-governance-operating-model)
-
-A DAMA-aligned data-governance operating model for a fictional regulated Swiss insurer, demonstrating how governance policy can be translated into an operational framework.
-
-**What it demonstrates:**
-
-* governed data domains with defined ownership and accountability
-* a business glossary and measurable data-quality thresholds
-* governance-issue and access-exception management
-* AI use-case classification, risk assessment and human oversight
-* automated structural, schema and referential controls
-* operational governance workflows through a Streamlit portal
-* continuous validation through GitHub Actions
-
-[View the live governance portal](https://enterprise-data-governance-model.streamlit.app/) · [Explore the repository](https://github.com/ernestowendling/enterprise-data-governance-operating-model)
+These projects explore how governance requirements translate into inspectable rules, evidence and applications.
 
 ## Selected projects
 
-* **[SAP Business AI Workflow](https://github.com/ernestowendling/SAP-Business-AI-Workflow)** — Controlled invoice extraction, supplier and purchase-order validation, approval controls and an auditable decision trail.
-* **[ESG Reporting AI Assistant](https://github.com/ernestowendling/esg-reporting-ai-assistant)** — Grounded AI support for ESG reporting, regulatory analysis, source citation and evidence-based disclosure drafting.
-* **[Python Control Lab](https://github.com/ernestowendling/diamond-python-control-lab)** — Applied data validation, exception handling and controlled business-process automation.
+### [Enterprise AI Governance & Risk Framework](https://github.com/ernestowendling/enterprise-ai-governance-risk-framework)
 
-## Core capabilities
+A synthetic reference implementation covering AI inventories, configurable risk classification, lifecycle gates, monitoring and oversight. Includes Python control logic, YAML rules, tests and a Streamlit demonstration.
 
-**Data governance:** Operating models · Accountability · Business glossaries · Data quality · Governance controls
+### [Enterprise Data Governance Operating Model](https://github.com/ernestowendling/enterprise-data-governance-operating-model)
 
-**Governed AI:** Risk classification · Human oversight · Traceability · Source citation · Audit trails
+A fictional operating model connecting data domains, ownership, business definitions, quality rules and governance issues. Includes structured registers, validation tests and a Streamlit portal.
 
-**Technical prototyping:** Python · SQL · Streamlit · APIs · pytest · GitHub Actions · LLMs · RAG
+### [ESG Reporting AI Assistant](https://github.com/ernestowendling/esg-reporting-ai-assistant)
 
-**Domain experience:** European financial services · ESG data · SAP-enabled business processes
+A document-retrieval prototype using synthetic ESG material, TF-IDF search and source references. Supports an extractive demonstration mode and optional LLM-generated drafts, with an insufficient-evidence threshold and human review.
 
-## Current focus
+## Implementation themes
 
-I am focused on data-governance, AI-governance and controlled-automation roles across Europe where business accountability, regulatory expectations and technical implementation must work together.
+- Explicit ownership and reviewable governance decisions
+- Configurable rules and validation controls
+- Source traceability and evidence for human review
+- Python, SQL, YAML, Streamlit, pytest and GitHub Actions across the portfolio
+
+These are demonstration projects. Scope and limitations are documented in each repository.
 
 ## Contact
 
