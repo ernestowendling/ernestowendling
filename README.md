@@ -4,7 +4,17 @@ Practical prototypes connecting data ownership, AI risk controls and traceable w
 
 These projects explore how governance requirements translate into inspectable rules, evidence and applications.
 
-## Selected projects
+## Featured project
+
+### [Governed Data Product Pipeline](https://github.com/ernestowendling/governed-data-product-pipeline)
+
+A runnable Python and SQL reference pipeline that turns synthetic claims-payment data into a governed daily data product. Versioned contracts, quality gates, quarantine and replay-safe loading connect source records to traceable metrics.
+
+**Verified:** 15 behavioral tests, sample ingestion and evidence export passed in GitHub Actions on Python 3.11, 3.12 and 3.13. Implemented with SQLite; PostgreSQL, dbt and cloud deployment remain planned extensions.
+
+[Walkthrough](https://github.com/ernestowendling/governed-data-product-pipeline/blob/main/docs/walkthrough.md) · [Architecture](https://github.com/ernestowendling/governed-data-product-pipeline/blob/main/docs/architecture.md) · [Validation](https://github.com/ernestowendling/governed-data-product-pipeline/blob/main/docs/validation.md)
+
+## Other selected projects
 
 ### [Enterprise AI Governance & Risk Framework](https://github.com/ernestowendling/enterprise-ai-governance-risk-framework)
 
@@ -21,6 +31,7 @@ A document-retrieval prototype using synthetic ESG material, TF-IDF search and s
 ## Implementation themes
 
 - Explicit ownership and reviewable governance decisions
+- Versioned data contracts, quality gates and replay-safe pipelines
 - Configurable rules and validation controls
 - Source traceability and evidence for human review
 - Python, SQL, YAML, Streamlit, pytest and GitHub Actions across the portfolio
