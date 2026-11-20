@@ -1,43 +1,33 @@
-# Data, AI & Governance
+# Enterprise Data Architecture, Internal Controls & Applied AI
 
-Practical prototypes connecting data ownership, AI risk controls and traceable workflows.
+Reference implementations translating master data governance, financial pre-close controls (ICS/SOX) and AI risk guardrails into deterministic validation engines, immutable audit lineage and four-eyes workflows.
 
-These projects explore how governance requirements translate into inspectable rules, evidence and applications.
+## Featured Architecture
 
-## Featured project
+### [Enterprise MDM & Finance ICS Gatekeeper](https://github.com/ernestowendling/enterprise-mdm-ics-gatekeeper)
+Modular Python, DuckDB and FastAPI control engine enforcing upstream quality gates before ERP / GDSN release across two domain rule packs:
+- **Finance Pre-Close & ICS (`finance_preclose_ics`):** Sub-ledger-to-GL trial balance tie-outs, FX cut-off validation, Segregation of Duties (SoD) conflict detection and BCBS 239 attribute lineage.
+- **Multi-Market Product MDM (`travel_retail_gdsn`):** GS1 Modulo-10 GTIN-14 validation, IATA UN1266 HAZMAT completeness, packaging hierarchy tolerances and market-assortment eligibility.
+- **Governance & Optional AI Layer:** Immutable SHA-256 hash-chained audit ledger, strict Maker/Checker state machine, exportable SOX/ICS evidence packs and an optional Amazon Bedrock (Claude) remediation adapter.
+
+## Selected Reference Implementations
 
 ### [Governed Data Product Pipeline](https://github.com/ernestowendling/governed-data-product-pipeline)
-
-A runnable Python and SQL reference pipeline that turns synthetic claims-payment data into a governed daily data product. Versioned contracts, quality gates, quarantine and replay-safe loading connect source records to traceable metrics.
-
-**Verified:** 15 behavioral tests, sample ingestion and evidence export passed in GitHub Actions on Python 3.11, 3.12 and 3.13. Implemented with SQLite; PostgreSQL, dbt and cloud deployment remain planned extensions.
-
-[Walkthrough](https://github.com/ernestowendling/governed-data-product-pipeline/blob/main/docs/walkthrough.md) · [Architecture](https://github.com/ernestowendling/governed-data-product-pipeline/blob/main/docs/architecture.md) · [Validation](https://github.com/ernestowendling/governed-data-product-pipeline/blob/main/docs/validation.md)
-
-## Other selected projects
-
-### [Enterprise AI Governance & Risk Framework](https://github.com/ernestowendling/enterprise-ai-governance-risk-framework)
-
-A synthetic reference implementation covering AI inventories, configurable risk classification, lifecycle gates, monitoring and oversight. Includes Python control logic, YAML rules, tests and a Streamlit demonstration.
+End-to-end Python and SQL reference pipeline enforcing versioned data contracts, upstream quality gates, automated record quarantine, replay-safe loading and source-to-metric lineage (`Python 3.11–3.13`, `pytest`, `GitHub Actions`).
 
 ### [Enterprise Data Governance Operating Model](https://github.com/ernestowendling/enterprise-data-governance-operating-model)
+Executable operating model linking data domains, stewardship ownership, business glossaries, validation rules and issue remediation registers via a Streamlit governance cockpit.
 
-A fictional operating model connecting data domains, ownership, business definitions, quality rules and governance issues. Includes structured registers, validation tests and a Streamlit portal.
+### [Enterprise AI Governance & Risk Framework](https://github.com/ernestowendling/enterprise-ai-governance-risk-framework)
+Rule-driven AI system inventory implementing configurable risk tiering, pre-deployment lifecycle gates, runtime monitoring controls and human-in-the-loop sign-off evidence.
 
-### [ESG Reporting AI Assistant](https://github.com/ernestowendling/esg-reporting-ai-assistant)
+### [ESG Reporting Control & Retrieval Assistant](https://github.com/ernestowendling/esg-reporting-ai-assistant)
+Audit-ready disclosure workflow combining deterministic source retrieval, strict citation thresholds and optional LLM drafting gated by mandatory human review.
 
-A document-retrieval prototype using synthetic ESG material, TF-IDF search and source references. Supports an extractive demonstration mode and optional LLM-generated drafts, with an insufficient-evidence threshold and human review.
-
-## Implementation themes
-
-- Explicit ownership and reviewable governance decisions
-- Versioned data contracts, quality gates and replay-safe pipelines
-- Configurable rules and validation controls
-- Source traceability and evidence for human review
-- Python, SQL, YAML, Streamlit, pytest and GitHub Actions across the portfolio
-
-These are demonstration projects. Scope and limitations are documented in each repository.
+## Architectural Principles
+- **Deterministic Gates Over Probabilistic Overrides:** Hard accounting, regulatory and master-data rules execute deterministically; LLMs assist remediation without bypassing controls.
+- **Cryptographic & Replay-Safe Lineage:** Every validation run produces inspectable, reproducible control evidence suitable for internal audit review.
+- **Explicit Ownership & Segregation of Duties:** Maker/Checker separation enforced at state-machine level.
 
 ## Contact
-
-[LinkedIn](https://www.linkedin.com/in/ernestowendling)
+[LinkedIn](https://www.linkedin.com/in/ernestowendling) · `tech@ernestowendling.ch`
