@@ -12,6 +12,9 @@ Modular Python, DuckDB and FastAPI control engine enforcing upstream quality gat
 
 ## Selected Reference Implementations
 
+### [Hospitality Power BI Revenue & Night Audit Analytics](https://github.com/ernestowendling/hospitality-powerbi-revenue-analytics)
+Multi-property Swiss hotel analytics pipeline combining a DuckDB Star Schema, a deterministic Night Audit DQ gate (PMS/POS reconciliation), and a version-controlled Power BI DAX/TMDL measure library (`Occupancy`, `ADR`, `RevPAR`, `TRevPAR`, `Segment Mix`).
+
 ### [Governed Data Product Pipeline](https://github.com/ernestowendling/governed-data-product-pipeline)
 End-to-end Python and SQL reference pipeline enforcing versioned data contracts, upstream quality gates, automated record quarantine, replay-safe loading and source-to-metric lineage (`Python 3.11–3.13`, `pytest`, `GitHub Actions`).
 
